@@ -11,6 +11,17 @@ ABOUT ME
 - Currently learning: [e.g. Data Structures, Java, C++, system design]
 - Email: [YOUR EMAIL or "omit"]
 
+- ## 🐍 Contribution Graph
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nikhith128/nikhith128/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nikhith128/nikhith128/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/nikhith128/nikhith128/output/github-snake-dark.svg" />
+</picture>
+
+---
+  
+
 - ## 🔥 GitHub Streak
 
 <p align="center">
