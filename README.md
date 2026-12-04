@@ -64,16 +64,7 @@ I'm an engineering student passionate about building real-world applications, ex
 
 ---
 
-## 📦 Featured Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| 🌱 FoodBridge AI | Connects surplus-food donors, NGOs and volunteers | React, Node.js, Express, Prisma, MySQL |
-| 💰 FinanceAI | Full-stack personal finance management application | Node.js, Express, MongoDB |
-| 📊 Rupee3D | Personal finance tracker with 3D landing page and AI insights | React, Express, Supabase, Gemini |
-| 🎯 Invictoria | Technical debate competition platform | Backend APIs, Swagger |
-| 📚 CIE CO Attainment | Course outcome attainment management platform | Django REST Framework, PostgreSQL |
-
+v
 ---
 
 ## 🎯 Currently Working On
