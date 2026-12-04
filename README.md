@@ -1,58 +1,78 @@
-<h1 align="center">Hi, I'm YOUR NAME 👋</h1>
+You are an expert GitHub profile designer and technical writer.
+
+TASK
+Write a complete, professional GitHub profile README.md for the profile repository [GITHUB_USERNAME]/[GITHUB_USERNAME]. Output ONLY the final markdown inside one code block, with no explanation before or after.
+
+ABOUT ME
+- Name: [YOUR NAME]
+- Role: [e.g. Engineering student | Full-Stack Developer | AI Enthusiast]
+- One-line personality/tagline: [e.g. Curious by nature. Developer by passion.]
+- What I enjoy: [e.g. full-stack apps, backend APIs, AI integration, learning by building]
+- Currently learning: [e.g. Data Structures, Java, C++, system design]
+- Email: [YOUR EMAIL or "omit"]
+
+- ## 🔥 GitHub Streak
 
 <p align="center">
-  <b>Engineering Student · Full-Stack Developer · AI Enthusiast</b>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/GitHub-nikhith128-181717?logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Status-Building%20in%20public-6a11cb" />
-  <img src="https://img.shields.io/badge/Focus-Full--Stack%20%2B%20AI-1572B6" />
+  <img src="https://streak-stats.demolab.com/?user=nikhith128&theme=dark&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
 
-## 🚀 About Me
-
-I'm a first-year engineering student who learns by shipping. I build full-stack web apps, work on team backends, and experiment with AI features in real projects.
-
-> Curiosity in. Thoughtful software out.
-
 ## 🛠️ Tech Stack
 
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express-000000?logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?logo=visualstudiocode&logoColor=white" />
-</p>
+### 💻 Languages
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
-## 📦 Featured Projects
+### 🎨 Frontend
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**FinanceAI**](https://github.com/nikhith128/FINANCEAI-REPO) | Full-stack personal finance web app | Node, Express, MongoDB |
-| [**Rupee3D**](https://github.com/nikhith128/RUPEE3D-REPO) | Personal finance tracker with a 3D landing page and AI insights | React, Express, Supabase, Gemini |
-| [**FoodBridge AI**](https://github.com/nikhith128/FOODBRIDGE-REPO) | Connects surplus-food donors, NGOs and volunteers | Web app, AI-assisted build |
-| **Invictoria** | Technical debate competition platform (team project, backend developer) | Node, REST APIs, Swagger |
+### ⚙️ Backend
+![Node.js](https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/EXPRESS.JS-000000?style=for-the-badge&logo=express&logoColor=white)
+![Django](https://img.shields.io/badge/DJANGO-092E20?style=for-the-badge&logo=django&logoColor=white)
 
-## 🎯 Currently
+### 🗄️ Databases
+![MySQL](https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MONGODB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Supabase](https://img.shields.io/badge/SUPABASE-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-- 🔨 Building and polishing my full-stack projects
-- 📚 Strengthening data structures, Java and C++
-- 🤖 Adding AI features to real apps
+### 🧰 Tools & Platforms
+![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Render](https://img.shields.io/badge/RENDER-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+![Postman](https://img.shields.io/badge/POSTMAN-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-## 📫 Connect
+FEATURED PROJECTS (table: Project | Description | Technologies)
+1. [Project name] | [one-line description] | [technologies] | [repo URL or "private, no link"]
+2. [Project name] | [one-line description] | [technologies] | [repo URL or "private, no link"]
+3. [Project name] | [one-line description] | [technologies] | [repo URL or "private, no link"]
 
-- GitHub: [@nikhith128](https://github.com/nikhith128)
-- Email: YOUR.EMAIL@gmail.com
+REQUIRED SECTIONS (in this order)
+1. Centered heading: "Hi, I'm [FIRST NAME] 👋" and a centered subtitle line with my role
+2. A row of shields.io badges (GitHub username, focus area, status)
+3. About Me (short paragraph + 4 to 5 emoji bullets)
+4. Tech Stack (shields.io badges grouped by category)
+5. Featured Projects (the table above; link only public repos)
+6. Currently Working On (4 to 5 bullets)
+7. Connect With Me (GitHub link, email)
+8. A centered closing tagline in italics
 
-<p align="center"><i>Build with curiosity. Ship with care. Keep learning.</i></p>
+STRICT RULES
+- Use ONLY badges from img.shields.io. Do NOT use capsule-render, skillicons.dev, github-readme-stats, komarev, or any other external image service, because they fail to load.
+- Use only standard GitHub-flavored markdown and simple HTML (<p align="center">, <img>). No JavaScript.
+- Use horizontal rules (---) between sections.
+- Do not invent projects, links, numbers, or achievements I did not give you.
+- Leave no placeholder text in the output. If a field was "omit", skip that line entirely.
+- Keep the whole README under 90 lines and easy to scan.
+- Make sure every badge URL is valid and every table row has the same number of columns.
+
+BEFORE WRITING
+If any field above is still in [BRACKETS], ask me for it first. Otherwise, write the README immediately.
